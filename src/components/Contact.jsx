@@ -4,7 +4,7 @@ import './Contact.css'
 const contactInfo = [
   { icon: '🌐', label: 'Website', value: 'www.gandivatechsolutions.com', href: 'https://www.gandivatechsolutions.com' },
   { icon: '📧', label: 'Email', value: 'info@gandivatechsolutions.com', href: 'mailto:info@gandivatechsolutions.com' },
-  { icon: '📍', label: 'Address', value: '50, Cyber Hills Colony, VIP Hills, Silicon Valley, Madhapur, Hyderabad, Telangana 500081', href: null },
+  { icon: '📍', label: 'Address', value: '51, Cyber Hills Colony, VIP Hills, Silicon Valley, Madhapur, Hyderabad, Telangana 500081', href: null },
 ]
 
 const services = [
